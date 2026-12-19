@@ -26,3 +26,5 @@ The Arduino detects button presses and switches the project between ON and OFF s
 The LED behaved unpredictably because the button input was floating when the button wasn't pressed.
 I fixed this by adding a 10kΩ pulldown resistor, which keeps the input LOW when the button is released and makes the circuit work reliably.
 
+## Proof
+![Button-Controlled LED circuit proof](20261205_023937359_iOS.png)
